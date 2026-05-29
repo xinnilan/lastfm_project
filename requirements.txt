@@ -1,2 +1,6 @@
 duckdb>=1.4
+pandas>=2.0
+plotly>=5.0
+prefect>=3.0
 requests>=2.32
+streamlit>=1.35
