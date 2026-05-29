@@ -22,4 +22,3 @@ Key takeaways for a beginner
     3.    Schema-on-read vs schema-on-write. Bronze accepts whatever the source gives you; silver enforces a contract. Knowing where to draw that line is most of the job.
     4.    DuckDB + Parquet is the modern data stack in miniature. The SQL you write here is the same SQL you’d write in Snowflake or BigQuery — the skill transfers directly.
     5.    Orchestration is not just scheduling. Prefect’s real value is retries, observability, and dependency tracking. That’s why a @flow beats a bash script even when both “work.”
-Want me to scaffold the folder structure and starter files for each layer next?
